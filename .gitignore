@@ -1,0 +1,12 @@
+# Verilator build artifacts & simulation outputs
+sim/obj_dir/
+*.vcd
+*.fst
+*.out
+*.exe
+
+# Temporary / editor / OS files
+*~
+*.swp
+*.tmp
+.DS_Store
