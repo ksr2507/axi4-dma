@@ -10,3 +10,15 @@ sim/obj_dir/
 *.swp
 *.tmp
 .DS_Store
+
+# Python / Cocotb
+.venv/
+__pycache__/
+*.pyc
+sim_build/
+results.xml
+
+# Synthesis / formal outputs
+*.sby_work/
+synth/*.json
+synth/*.v
